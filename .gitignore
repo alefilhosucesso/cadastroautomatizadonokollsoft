@@ -1,0 +1,20 @@
+# Logs de execucao
+logs/
+
+# Backups automaticos do config
+*.bak_*
+
+# Saidas geradas pelos scripts
+cadastro_empresas_resultado.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Config local do Claude Code
+.claude/
+
+# Lista real de CNPJs (dado de cliente, fica so na maquina)
+cnpjs.txt

@@ -1,0 +1,8 @@
+# Coloque um CNPJ por linha (com ou sem pontuacao).
+# Linhas comecando com # sao ignoradas.
+#
+# Copie este arquivo como "cnpjs.txt" e edite com os CNPJs reais.
+# O cnpjs.txt nao vai para o GitHub.
+#
+# Exemplo:
+11.111.111/0001-11
